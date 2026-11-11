@@ -1,0 +1,282 @@
+/* Cada pantalla y sección tiene su propio selector. */
+
+/* Plaza Vea */
+.plaza-page { -fx-padding: 25 27 28; }
+.plaza-origin {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.plaza-fields {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.plaza-evidence {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Productos */
+.products-page { -fx-padding: 25 27 28; }
+.products-catalog {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.products-editor {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Monitoreo */
+.monitoring-page { -fx-padding: 25 27 28; }
+.monitoring-catalog {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.monitoring-inclusion {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.monitoring-schedule {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Fuentes */
+.sources-page { -fx-padding: 25 27 28; }
+.sources-list {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.sources-editor {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Homologados */
+.homologated-page { -fx-padding: 25 27 28; }
+.homologated-table {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Extracción */
+.extraction-page { -fx-padding: 25 27 28; }
+.extraction-query {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.extraction-runs {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.extraction-candidates {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.extraction-review {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Alertas */
+.alerts-page { -fx-padding: 25 27 28; }
+.alerts-list {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.alerts-review {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Reportes */
+.reports-page { -fx-padding: 25 27 28; }
+.reports-filters {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.reports-results {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Usuarios */
+.users-page { -fx-padding: 25 27 28; }
+.users-list {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.users-editor {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Roles */
+.roles-page { -fx-padding: 25 27 28; }
+.roles-list {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.roles-editor {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Inicio */
+.dashboard { -fx-padding: 25 27 28; }
+.dashboard-products {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.dashboard-sources {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.dashboard-monitored {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.dashboard-pending {
+    -fx-background-color: #fcf0f1;
+    -fx-background-radius: 12;
+    -fx-border-color: #efd4da;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.dashboard-coverage {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.dashboard-alerts {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Acceso */
+.login-card {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.login-brand {
+    -fx-alignment: center-left;
+    -fx-background-color: -app-selection;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+.connection-card {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 17;
+}
+
+/* Detalles de cada vista */
+.access-surface { -fx-padding: 18; }
+.login-brand .label { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #761629; }
+.login-title { -fx-font-size: 23px; -fx-font-weight: bold; }
+.alerts-decision { -fx-padding: 12 0 0; -fx-border-color: -app-border transparent transparent transparent; }
+.alerts-attention { -fx-padding: 12 0 0; -fx-border-color: -app-border transparent transparent transparent; }
+.roles-modules { -fx-padding: 7 0 0; }
+.scraping-banner { -fx-background-color: #fcf0d7; -fx-background-radius: 7; -fx-padding: 9 12; }
+.scraping-banner .label { -fx-text-fill: #75490c; -fx-font-weight: bold; }
+.dashboard-updated { -fx-text-fill: -app-muted; -fx-font-size: 12px; -fx-max-width: Infinity; -fx-alignment: CENTER_RIGHT; }
+.metric-title { -fx-font-size: 12px; -fx-font-weight: bold; }
+.metric-value { -fx-font-size: 33px; -fx-font-weight: bold; }
+.dashboard-pending .metric-value { -fx-text-fill: -app-accent; }
+.dashboard-coverage .chart-plot-background { -fx-background-color: transparent; }
+.dashboard-coverage .chart-horizontal-grid-lines, .dashboard-coverage .chart-vertical-grid-lines { -fx-stroke: #ece5e2; }
+.dashboard-coverage .default-color0.chart-bar { -fx-bar-fill: -app-accent; }
+.dashboard-alerts .chart-pie { -fx-border-color: white; -fx-border-width: 2; }
+.donut-center { -fx-background-color: white; -fx-background-radius: 80; }
+.donut-center .label { -fx-text-fill: -app-muted; -fx-font-size: 11px; }
+.donut-center .donut-total { -fx-text-fill: -app-ink; -fx-font-size: 25px; -fx-font-weight: bold; }

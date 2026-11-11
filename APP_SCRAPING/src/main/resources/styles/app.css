@@ -1,0 +1,153 @@
+@import "views.css";
+
+.root {
+    -app-background: #f6f4f1;
+    -app-surface: white;
+    -app-ink: #272225;
+    -app-muted: #665e62;
+    -app-border: #e7e0db;
+    -app-accent: #a71635;
+    -app-selection: #f9e9ec;
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -app-background;
+    -fx-accent: -app-accent;
+    -fx-focus-color: -app-accent;
+    -fx-faint-focus-color: #a7163526;
+}
+
+.label { -fx-text-fill: -app-ink; }
+.muted { -fx-text-fill: -app-muted; -fx-font-size: 12px; }
+.page-title { -fx-font-size: 32px; -fx-font-weight: bold; -fx-padding: 0 0 6 0; }
+.section-title { -fx-font-size: 16px; -fx-font-weight: bold; }
+
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.page-scroll { -fx-padding: 0; }
+.workspace-pages > .tab-header-area {
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+    -fx-opacity: 0;
+}
+.workspace-navigation {
+    -fx-padding: 15 12 12;
+    -fx-spacing: 19;
+    -fx-background-color: -app-surface;
+    -fx-border-color: transparent -app-border transparent transparent;
+}
+.button.navigation-toggle { -fx-padding: 6 9; }
+.navigation-brand {
+    -fx-padding: 0 2 15;
+    -fx-border-color: transparent transparent -app-border transparent;
+}
+.navigation-brand .label { -fx-text-fill: -app-muted; -fx-font-weight: bold; }
+.navigation-scroll { -fx-padding: 0; -fx-fit-to-width: true; }
+.navigation-group { -fx-font-size: 12px; }
+.titled-pane.navigation-group > .title {
+    -fx-background-color: transparent;
+    -fx-padding: 9 7;
+    -fx-font-weight: bold;
+}
+.titled-pane.navigation-group > .content { -fx-background-color: transparent; -fx-border-color: transparent; }
+.navigation-link.toggle-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-padding: 8 7;
+    -fx-text-fill: -app-ink;
+    -fx-cursor: hand;
+}
+.toggle-button.navigation-link:hover { -fx-background-color: -app-background; }
+.toggle-button.navigation-link:selected {
+    -fx-background-color: -app-selection;
+    -fx-border-color: transparent transparent transparent -app-accent;
+    -fx-text-fill: -app-accent;
+}
+.navigation-link:focused, .navigation-group:focused > .title {
+    -fx-border-color: -app-accent;
+    -fx-border-radius: 6;
+}
+.navigation-session {
+    -fx-padding: 13 0 0;
+    -fx-border-color: -app-border transparent transparent transparent;
+}
+.navigation-account { -fx-text-fill: -app-muted; -fx-font-size: 12px; }
+
+.status-bar {
+    -fx-background-color: -app-surface;
+    -fx-padding: 7 18;
+    -fx-border-color: -app-border transparent transparent transparent;
+}
+.status-bar .label { -fx-font-size: 12px; -fx-text-fill: -app-muted; }
+.progress-indicator { -fx-progress-color: -app-accent; }
+
+.button {
+    -fx-background-color: -app-surface;
+    -fx-text-fill: -app-ink;
+    -fx-border-color: #d8cfc9;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 8 12;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #f7f3f1; }
+.button:focused { -fx-border-color: -app-accent; -fx-effect: dropshadow(gaussian, #a7163540, 4, 0, 0, 0); }
+.primary-button { -fx-background-color: -app-accent; -fx-border-color: -app-accent; -fx-text-fill: white; }
+.primary-button:hover { -fx-background-color: #85132b; }
+.danger-button { -fx-text-fill: -app-accent; -fx-border-color: #ebc8d0; }
+.quiet-button { -fx-font-size: 12px; }
+
+.text-field, .combo-box-base, .text-area, .spinner {
+    -fx-background-color: -app-surface;
+    -fx-border-color: #d8cfc9;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+}
+.text-field, .text-area { -fx-padding: 7 9; }
+.combo-box-base { -fx-padding: 3 7; }
+.date-picker, .spinner { -fx-padding: 0; }
+.date-picker > .text-field, .spinner > .text-field { -fx-border-color: transparent; }
+.text-area .content { -fx-background-color: -app-surface; }
+.text-input:focused, .combo-box-base:focused, .spinner:focused { -fx-border-color: -app-accent; }
+.text-input { -fx-prompt-text-fill: -app-muted; }
+.text-input:readonly { -fx-background-color: #f6f3f0; }
+
+.table-view, .list-view {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 1;
+}
+.table-view .column-header-background { -fx-background-color: #f4f0ed; -fx-background-radius: 8 8 0 0; }
+.table-view .column-header, .table-view .filler { -fx-background-color: transparent; -fx-size: 36; }
+.table-view .column-header .label { -fx-font-size: 12px; -fx-alignment: CENTER_LEFT; -fx-padding: 0 8; }
+.table-row-cell, .list-cell { -fx-background-color: -app-surface; }
+.table-row-cell:odd, .list-cell:odd { -fx-background-color: #fcfaf9; }
+.table-cell { -fx-border-color: transparent; -fx-padding: 8; -fx-text-fill: -app-ink; -fx-font-size: 12px; }
+.list-cell { -fx-padding: 9 10; -fx-text-fill: -app-ink; }
+.table-view .table-row-cell:filled:selected,
+.table-view .table-row-cell:filled:selected:focused,
+.table-view .table-row-cell:filled:selected:odd,
+.table-view .table-row-cell:filled:selected .table-cell {
+    -fx-background-color: -app-selection;
+    -fx-text-background-color: -app-ink;
+    -fx-text-fill: -app-ink;
+}
+.list-view .list-cell:filled:selected, .list-view .list-cell:filled:selected:focused {
+    -fx-background-color: -app-selection;
+    -fx-text-fill: -app-ink;
+}
+.combo-box > .list-cell { -fx-background-color: transparent; }
+.combo-box-popup .list-view .list-cell:filled:hover { -fx-background-color: #f5dce0; -fx-text-fill: #26374a; }
+
+.check-box { -fx-padding: 4 0; -fx-text-fill: -app-ink; }
+.check-box .box { -fx-background-color: white; -fx-border-color: #cfc4bd; -fx-border-radius: 4; -fx-background-radius: 4; }
+.check-box:selected .box { -fx-background-color: -app-accent; -fx-border-color: -app-accent; }
+.check-box:selected .mark { -fx-background-color: white; }
+.check-box:focused .box { -fx-border-color: -app-accent; }
+.titled-pane > .title { -fx-background-color: #f4f0ed; -fx-background-radius: 7; -fx-padding: 9 11; }
+.titled-pane > .content { -fx-background-color: -app-surface; -fx-border-color: -app-border; }
+.scroll-bar:horizontal, .scroll-bar:vertical { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: #cbc0ba; -fx-background-radius: 10; }
